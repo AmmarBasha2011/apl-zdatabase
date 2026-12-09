@@ -1,20 +1,20 @@
 {
-  "name": "zdatabase",
-  "package": "zDataBase",
-  "version": "1.0.0",
-  "title": "مكتبة zdatabase — مكتبة zDataBase للغة APL للغة APL",
-  "description": "مكتبة zDataBase للغة APL. كلمات عربية للغة APL تلف حزمة zDataBase.",
-  "entry": "zdatabase_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zDataBase"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zdatabase"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zdatabase"
+ "name": "zdatabase",
+ "package": "zDataBase",
+ "version": "1.0.0",
+ "title": "مكتبة zdatabase للغة APL",
+ "description": "مكتبة zDataBase للغة APL. كلمات عربية للغة APL تلف حزمة zDataBase.",
+ "entry": "zdatabase_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zDataBase"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zdatabase"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zdatabase"
 }
