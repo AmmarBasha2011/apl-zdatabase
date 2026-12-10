@@ -3,7 +3,7 @@
  "package": "zDataBase",
  "version": "1.0.0",
  "title": "مكتبة zdatabase للغة APL",
- "description": "مكتبة zDataBase للغة APL. كلمات عربية للغة APL تلف حزمة zDataBase.",
+ "description": "تسهيل العمل على sqlite3 بأنواع بايثون بأسماء عربية: الجداول والاستعلام.",
  "entry": "zdatabase_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
